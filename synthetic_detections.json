@@ -1,0 +1,23 @@
+{
+  "description": "Hand-authored bounding-box candidates for three imaginary frames; not outputs of a trained detector.",
+  "frames": [
+    {"time_seconds": 0, "candidates": [
+      {"label": "car", "confidence": 0.92, "box": [15, 20, 105, 65]},
+      {"label": "car", "confidence": 0.72, "box": [16, 22, 104, 65]},
+      {"label": "truck", "confidence": 0.87, "box": [150, 30, 260, 90]},
+      {"label": "person", "confidence": 0.91, "box": [300, 20, 310, 65]}
+    ]},
+    {"time_seconds": 0.5, "candidates": [
+      {"label": "car", "confidence": 0.93, "box": [25, 20, 115, 65]},
+      {"label": "bus", "confidence": 0.84, "box": [125, 35, 230, 95]},
+      {"label": "motorcycle", "confidence": 0.8, "box": [240, 68, 278, 105]},
+      {"label": "truck", "confidence": 0.31, "box": [180, 40, 260, 85]}
+    ]},
+    {"time_seconds": 1.0, "candidates": [
+      {"label": "truck", "confidence": 0.9, "box": [170, 30, 280, 90]},
+      {"label": "car", "confidence": 0.91, "box": [35, 20, 125, 65]},
+      {"label": "car", "confidence": 0.73, "box": [290, 25, 360, 68]},
+      {"label": "bus", "confidence": 0.35, "box": [120, 35, 210, 95]}
+    ]}
+  ]
+}

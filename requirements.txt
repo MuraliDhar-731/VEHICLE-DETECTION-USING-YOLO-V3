@@ -1,0 +1,2 @@
+# Optional: needed only for local video inference, not the synthetic demo.
+opencv-python-headless>=4.8,<5
